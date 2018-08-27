@@ -3,7 +3,7 @@ Welcome to the rpi-exboards wiki!
 ## 目標 🌵 
 NANTEN2 を Raspberry 🍓 Pi を使って制御したい！
 
-## スケジュール
+## スケジュール 🗓 
 - 2018/08/10 : キックオフ 👍 
 - 2018/08 -- 10 : 開発 / 動作試験 ⚙️ 
 
