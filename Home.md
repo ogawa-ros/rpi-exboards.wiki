@@ -12,9 +12,9 @@ NANTEN2 を Raspberry 🍓 Pi を使って制御したい！
 | :-----: | :-----: | :-----: | :-----: | :-----: |
 | AD / DAC | waveshare-high-precision-ad-da.py | 逆井 | x |  |
 | RS232 | seeed-rs232.py | 野田 | x |  |
-| モーションコントローラ | abelectronics-servo-pi-zero.py | 野田 | x |  |
+| Motion Ctrl | abelectronics-servo-pi-zero.py | 野田 | x |  |
 | ADC | abelectronics-adc-pi-zero.py | 野田 | x |  |
 | digital-IO | abelectronics-io-pi-plus.py | 塩谷 | x |  |
 
 ## 開発メモ / 議事録 📓 
-- 開発の進め方（未完成）
+- [[開発の進め方]]（未完成）
